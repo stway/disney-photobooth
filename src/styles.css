@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --app-radius: 1.25rem; }
+html, body, #root { height: 100%; }
+
+.bg-doodle {
+  background-image: radial-gradient(circle at 1px 1px, rgba(0,0,0,0.06) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.sparkle::after {
+  content: "✨";
+  animation: twinkle 2s infinite ease-in-out;
+  margin-left: .5rem;
+}
+@keyframes twinkle {
+  0%,100% { opacity: 0.2; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-2px); }
+}
+.polaroid {
+  background: #fff;
+  padding: 12px 12px 36px 12px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.15);
+}
